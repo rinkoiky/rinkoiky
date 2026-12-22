@@ -15,7 +15,7 @@ SecHack365 2026 – Research-Driven Course
 ### 🌱 Skills
 **Languages**
 
-[![My Skills](https://skillicons.dev/icons?i=python,go,java,c,cpp,atex)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=python,go,java,c,cpp)](https://skillicons.dev)
 
 **Tools & Infrastructure**
 
